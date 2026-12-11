@@ -1,0 +1,4 @@
+FROM ./qwen3-5b-coder.gguf
+PARAMETER num_ctx 8192
+PARAMETER temperature 0.3
+SYSTEM "คุณคือผู้ช่วยเขียนโค้ด วิเคราะห์ SQL และแก้โจทย์ตรรกะ ตอบกระชับ แม่นยำ และเป็นขั้นตอน"
