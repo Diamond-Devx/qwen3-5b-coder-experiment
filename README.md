@@ -52,7 +52,7 @@
 
 ## 5. วิธีติดตั้งและรันใช้งานบนเครื่อง (Quick Start)
 
-1. ดาวน์โหลดไฟล์โมเดล `qwen3-5b-coder.gguf` (2.9 GB) จาก [Google Drive :https://drive.google.com/file/d/1wCCd8P5NJHRLS2ZebiWkwczYpxciokR0/view?usp=sharing] มาวางไว้ในโฟลเดอร์เดียวกับ `Modelfile`
+1. ดาวน์โหลดไฟล์โมเดล `qwen3-5b-coder.gguf` (2.9 GB) จาก [[Google Drive]](https://drive.google.com/drive/folders/1U2F6KdlQHdn6qdnsG_rd9aoISLWP23Ty?usp=sharing) มาวางไว้ในโฟลเดอร์เดียวกับ `Modelfile`
 2. สร้างและรันโมเดลผ่าน Ollama:
    ```bash
    ollama create qwen3-5b-coder -f Modelfile
